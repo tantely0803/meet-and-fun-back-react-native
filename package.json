@@ -1,0 +1,27 @@
+{
+  "name": "meet-and-fun-back",
+  "version": "1.0.0",
+  "description": "meet and fun app ",
+  "main": "index.js",
+  "scripts": {
+    "test": "test",
+    "run": "node index"
+  },
+  "author": "sitraka",
+  "license": "ISC",
+  "dependencies": {
+    "@sendgrid/mail": "^7.7.0",
+    "axios": "^0.27.2",
+    "bcrypt": "^5.0.1",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.1",
+    "express": "^4.18.1",
+    "express-validator": "^6.14.2",
+    "fs": "^0.0.1-security",
+    "jsonwebtoken": "^8.5.1",
+    "moment": "^2.29.3",
+    "mysql2": "^2.3.3",
+    "sequelize": "^6.20.1"
+  }
+}
